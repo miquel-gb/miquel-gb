@@ -1,4 +1,6 @@
-<h2>Hey 👋, I'm Miquel</h2>
+<p align="center">
+  <img src="./profile/banner.svg" alt="Hey there, I'm Miquel GB. Full-stack developer, musician, sound tech and trail runner" width="100%" />
+</p>
 
 <p>
 I'm a full-stack software developer who loves building things for the web. Most of my days go into Angular, React and TypeScript on the front end, and .NET and Node on the back end.
@@ -68,5 +70,14 @@ Tech and music nerd, always curious and always looking for something new to lear
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
     <img src="./profile/top-langs-light.svg" alt="Miquel's most used languages" height="165" />
+  </picture>
+</p>
+
+<h2>Contribution snake 🐍</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <img src="./profile/snake-light.svg" alt="Snake eating my GitHub contribution graph" width="100%" />
   </picture>
 </p>
