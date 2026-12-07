@@ -1,47 +1,72 @@
 <h2>Hey 👋, I'm Miquel</h2>
-<p>Software developer, mainly focused on front-end development using technologies as Angular, JS, React, etc., also able to work with more back-end-related technologies as .Net or Java.
-<br/><br/>
-After studying a higher degree in Crossplatform Software Development in Mallorca and continuing my studies at the UNED (Universidad Nacional de Educación a Distancia) I started working as a front-end developer, later on I moved out of the island looking for new experiences that allow me to learn new things, nowadays I'm working remotely as a Senior Software Engineer / Frontend at <strong><a href="https://www.babtec.de/en">Babtec Informationssysteme</a></strong>.
-<br/><br/>
-Technology and music enthusiast, always interested in learning new things and improving my capabilities.</p>
 
 <p>
-
-<h2>Find me online!</h2>
-<a href="https://www.linkedin.com/in/ginesbm/"><img src="https://img.shields.io/badge/-@ginesbm-0077B5?style=flat&amp;labelColor=0077B5&amp;logo=LinkedIn&amp;link=https://www.linkedin.com/in/ginesbm/" alt="LinkedIn Badge"></a> <a href="https://twitter.com/miquel_gb_"><img src="https://img.shields.io/badge/-@miquel_gb_-4E69C8?style=flat&amp;labelColor=4E69C8&amp;logo=twitter&amp;link=https://twitter.com/miquel_gb_" alt="Twitter Badge"></a>  <a href="https://www.instagram.com/miquelgb/"><img src="https://img.shields.io/badge/-@miquelgb-14c767?style=flat&amp;labelColor=14c767&amp;logo=instagram&amp;link=https://www.instagram.com/miquelgb/" alt="Instagram Badge"></a> <a href="https://open.spotify.com/user/1135710338"><img src="https://img.shields.io/badge/-@Miquel%20GB-1ED760?style=flat&amp;labelColor=fff&amp;logo=Spotify&amp;link=https://open.spotify.com/user/1135710338" alt="Spotify Badge"></a>
-
+I'm a full-stack software developer who loves building things for the web. Most of my days go into Angular, React and TypeScript on the front end, and .NET and Node on the back end.
 </p>
 
+<p>
+I studied Cross-Platform Application Development in Mallorca and then continued at the UNED (Universidad Nacional de Educación a Distancia). After a few years as a front-end developer, I left the island looking for new experiences and new things to learn. These days I work remotely as a <strong>Senior Software Engineer</strong> at <strong><a href="https://www.babtec.de/en">Babtec Informationssysteme</a></strong>.
+</p>
+
+<p>
+Tech and music nerd, always curious and always looking for something new to learn.
+</p>
+
+<h2>Find me online</h2>
+
+<p>
+<a href="https://www.linkedin.com/in/ginesbm/"><img src="https://img.shields.io/badge/LinkedIn-@ginesbm-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/miquel_gb_"><img src="https://img.shields.io/badge/X-@miquel__gb__-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/miquelgb/"><img src="https://img.shields.io/badge/Instagram-@miquelgb-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://open.spotify.com/user/1135710338"><img src="https://img.shields.io/badge/Spotify-Miquel%20GB-1ED760?style=flat&logo=spotify&logoColor=white" alt="Spotify" /></a>
+<a href="https://www.strava.com/athletes/36839165"><img src="https://img.shields.io/badge/Strava-Miquel%20GB-FC4C02?style=flat&logo=strava&logoColor=white" alt="Strava" /></a>
+</p>
+
+<p>If you want to get in touch, LinkedIn is the best place to reach me.</p>
+
 <h2>Some things about me</h2>
+
 <ul>
-<li>Started self-taught coding at 16. I've always been into developing related stuff!</li>
-<li>Been playing videogames my whole life (still play a bit nowadays, not gonna lie).</li>
-<li>I love listening and playing all kinds of music. I play guitar and bass and I can play a bit of piano.</li>
-<li>I'm kind of a sport enthusiast, I like practicing all kind of sports, mostly trail running. Feel free to stalk me on <a href="https://www.strava.com/athletes/36839165">strava</a>.</li>
+  <li>💻 I started teaching myself to code at 16, and I've been hooked ever since.</li>
+  <li>🎮 I've played video games my whole life, and I still love them. Ask me about the last one I couldn't put down.</li>
+  <li>🎸 Music is a huge part of my life. I listen to pretty much everything, I play guitar and bass, and I can get by on the piano.</li>
+  <li>🎭 I help out as a sound technician for musical theatre productions. Mixing a live show is a very different kind of debugging!</li>
+  <li>🏃 I'm into all kinds of sports, mostly trail running. You can follow my runs on <a href="https://www.strava.com/athletes/36839165">Strava</a>.</li>
 </ul>
 
 <h2>Tools I work with</h2>
+
 <p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular-js" title="angular-js" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" title="javascript" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" title="typescript" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" title="react" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" title="html5" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" title="css3" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" title="sass" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="bootstrap" title="bootstrap" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" title="nodejs" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" title="python" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass" title="Sass" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" title="Go" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" title="dotnet" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" title="java" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" title="git" width="40" height="40"/> 
-<img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" title="grafana" width="40" height="40"/>
-<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" title="jenkins" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" title="mysql" width="40" height="40" />
-<img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" title="mssql" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" title="SQL Server" width="40" height="40" />
 </p>
 
-<p><img style="height: 165px; width: 390px" align="left" src="https://github-readme-stats.vercel.app/api?username=miquel-gb&show_icons=true&count_private=true" alt="miquel-gb" />
-<img style="height: 165px; width: 390px" align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=miquel-gb&show_icons=true&locale=en&layout=compact" alt="miquel-gb" /></p>
+<h2>GitHub stats</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img src="./profile/stats-light.svg" alt="Miquel's GitHub stats" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img src="./profile/top-langs-light.svg" alt="Miquel's most used languages" height="165" />
+  </picture>
+</p>
