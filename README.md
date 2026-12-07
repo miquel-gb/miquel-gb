@@ -1,7 +1,7 @@
 <h2>Hey 👋, I'm Miquel</h2>
 
 <p>
-I'm a full-stack software developer who loves building things for the web. Most of my days go into Angular, React and TypeScript on the front end, and .NET and Java on the back end.
+I'm a full-stack software developer who loves building things for the web. Most of my days go into Angular, React and TypeScript on the front end, and .NET and Node on the back end.
 </p>
 
 <p>
